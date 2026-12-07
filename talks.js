@@ -16,7 +16,8 @@
 //   photo          a square image: headshots in assets/speakers/, event art in assets/events/
 //   notes          a short line under the date; may hold a link
 //   abstract, bio  plain text in `backticks`; a blank line starts a new paragraph
-//   cancelled      true, or a reason: the week shows "No seminar"
+//   cancelled      true, or a reason: the week shows "No seminar";
+//                  on a talk with a speaker or title, the talk stays listed, marked Cancelled
 //   skip           'reason': the week is left off the calendar
 //   talks          several talks in one slot: a list of { start, end, title, speaker, ... }
 
@@ -315,6 +316,7 @@ const talks = [
     location: '32-D463 Star Room',
     site: 'https://www.antoinesalaun.com',
     photo: 'assets/speakers/antoine-salaun.webp',
+    cancelled: true,
   },
   {
     date: '2026-12-15',
