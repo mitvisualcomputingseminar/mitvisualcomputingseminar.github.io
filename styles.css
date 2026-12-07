@@ -3,7 +3,7 @@
   --honey: #F0B323;
   --blue:  #009CDE;
   --green: #17803D;
-  --red:   #C62828;
+  --red:   #D43F4E;
   --light: #E9EAEA;
   --ink:   #0C0C0C;
   --muted: #4b4f56;
@@ -16,7 +16,7 @@
   --honey: #F6C24F;
   --blue:  #00a2ff;
   --green: #22A557;
-  --red:   #F0605D;
+  --red:   #FF7A85;
   --light: #2A2D2D;
   --ink:   #e6e7e8;
   --muted: #b3b8be;
@@ -175,7 +175,8 @@ section{ scroll-margin-top: 88px; }
 [data-theme="dark"] .event.off .date{ background: linear-gradient(180deg, #3A3D40, #26282A); }
 .event.off h4, [data-theme="dark"] .event.off h4{ color: var(--muted); }
 .event.off .date-photo{ filter: grayscale(1); opacity: .6; }
-.cancelled{ color: var(--red); font-weight: 800; }
+.cancelled{ color: var(--red); font-weight: 700; letter-spacing: .01em; }
+.cancelled .icon{ margin-right: .4em; vertical-align: -.13em; }
 /* Action buttons */
 .event .actions{ margin: 12px 0 2px; display:flex; gap:8px; flex-wrap:wrap; }
 .event .actions .btn, .modal-actions .btn{ display:inline-flex; align-items:center; justify-content:center; white-space:nowrap; font: inherit; font-size: .85rem; font-weight: 800; line-height: 1.2; padding: 8px 18px; }

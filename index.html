@@ -145,7 +145,7 @@
     const tz = 'America/New_York';
     const locationName = '32-D463 Star Room';
     const cancelledTalk = ev => ev.cancelled && [ev.speaker, ev.title].some(s => s && s !== 'TBA');
-    const cancelledHTML = ev => `<span class="cancelled">${typeof ev.cancelled === 'string' ? ev.cancelled : 'Seminar Cancelled — see you next week!'}</span>`;
+    const cancelledHTML = ev => `<span class="cancelled"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 2v4"/><path d="M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/><path d="m14 14-4 4"/><path d="m10 14 4 4"/></svg>${typeof ev.cancelled === 'string' ? ev.cancelled : 'Seminar Cancelled — see you next week!'}</span>`;
     const whereHTML = ev => ev.moved ? `<span class="moved">Room change: ${ev.location}</span>` : (ev.location || locationName);
 
     const fmt = new Intl.DateTimeFormat(undefined, { month: 'long', day: 'numeric', year: 'numeric' });
